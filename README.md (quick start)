@@ -1,0 +1,16 @@
+# AI Agents Marketplace — Frontend Scaffold
+
+
+## Setup
+
+
+1. Create a new folder and copy the project files.
+2. Run:
+
+
+```bash
+npm install
+# or: yarn
+
+
+npm run dev
